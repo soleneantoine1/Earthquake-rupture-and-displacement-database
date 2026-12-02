@@ -1,6 +1,6 @@
 # Surface-rupture earthquake database
 
-# Authors: Solene Antoine (SCEC/USC), Ahmed Elbanna (SCEC/USC), Theo Bourdais (Caltech), and Roland Burgman (UC Berkeley)
+# Authors: Solene Antoine (SCEC/USC), Ahmed Elbanna (SCEC/USC), and Roland Burgman (UC Berkeley)
 # Created: 10/22/2026
 # Last update: 10/22/2026
 
